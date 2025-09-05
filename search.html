@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search weather information for any city">
+  <!-- links -->
+  <link rel="icon" type="png" href="img/icon.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/search.css" />
+  <!-- Title -->
+  <title>Weather Search</title>
+</head>
+
+<body>
+  <div id="screen">
+    <!-- main section -->
+    <header>
+      <h1>Search For City</h1>
+    </header>
+    
+    <!-- search -->
+    <section class="search">
+      <div class="search-icon">
+        <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <input class="searchinput" type="text" placeholder="Enter city name..." aria-label="Search for a city">
+    </section>
+    
+    <!-- message -->
+    <section class="message">
+      <p>You have the option to search by city, state, or country names.</p>
+    </section>
+    
+    <!-- error message -->
+    <section class="error-message">
+      <p>One of the specified locations (city, state, or country) was not found. Please try again</p>
+    </section>
+    
+    <!-- weather results -->
+    <section class="return">
+      <div class="box">
+        <div class="weather-box">
+          <div class="name">
+            <div class="city-name">London</div>
+            <div class="weather-temp">20°</div>
+          </div>
+          <div class="weather-icon">
+            <img class="weather-img" src="img/haze.png" alt="Weather condition">
+          </div>
+        </div>
+        
+        <!-- Weather details row 1 -->
+        <div class="weather-desc">
+          <div class="desc-box">
+            <div class="desc-icon">
+              <i class="fa-solid fa-wind"></i>
+            </div>
+            <div class="desc-name">Wind</div>
+            <div class="desc-info wind">15 m/s</div>
+          </div>
+
+          <div class="desc-box">
+            <div class="desc-icon">
+              <i class="fa-solid fa-temperature-full"></i>
+            </div>
+            <div class="desc-name">Pressure</div>
+            <div class="desc-info pressure">1015 mbar</div>
+          </div>
+
+          <div class="desc-box">
+            <div class="desc-icon">
+              <i class="fa-solid fa-droplet"></i>
+            </div>
+            <div class="desc-name">Humidity</div>
+            <div class="desc-info humidity">50%</div>
+          </div>
+        </div>
+        
+        <!-- Weather details row 2 -->
+        <div class="weather-desc">
+          <div class="desc-box">
+            <div class="desc-icon">
+              <i class="fa-solid fa-sun"></i>
+            </div>
+            <div class="desc-name">Sun Rise</div>
+            <div class="desc-info sunrise">06:30</div>
+          </div>
+
+          <div class="desc-box">
+            <div class="desc-icon">
+              <i class="fa-solid fa-cloud-sun"></i>
+            </div>
+            <div class="desc-name">Sun Set</div>
+            <div class="desc-info sunset">18:45</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- nav section -->
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html" aria-label="Current location">
+            <i class="fa-solid fa-location-arrow"></i>
+          </a>
+        </li>
+        <li>
+          <a class="active" href="search.html" aria-label="Search weather">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <!-- main.js -->
+  <script src="js/search.js"></script>
+</body>
+
+</html>
